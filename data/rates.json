@@ -1,9 +1,9 @@
 {
   "base": "USD",
   "quote": "NGN",
-  "rate": 1395.9937,
-  "rate_date": "2026-12-11",
+  "rate": 1396.4884,
+  "rate_date": "2026-12-18",
   "source_id": "frankfurter-cbn",
   "source_label": "Frankfurter, CBN provider",
-  "fetched_at": "2026-12-18T12:40:34.152Z"
+  "fetched_at": "2026-12-19T11:59:29.785Z"
 }
